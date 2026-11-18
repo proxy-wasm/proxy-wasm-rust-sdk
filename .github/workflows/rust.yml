@@ -428,7 +428,11 @@ jobs:
     runs-on: ubuntu-24.04
 
     strategy:
+      fail-fast: false
       matrix:
+        toolchain:
+        - 'stable'
+        - 'nightly'
         example:
         - 'hello_world'
         - 'http_auth_random'
@@ -463,20 +467,21 @@ jobs:
           ~/.cargo/registry
           ~/.rustup
           **/target
-        key: example-${{ matrix.example }}-${{ hashFiles('Cargo.toml') }}
+        key: example-${{ matrix.toolchain }}-${{ matrix.example }}-${{ hashFiles('Cargo.toml') }}
 
     - name: Install Rustup
       if: ${{ env.ACT }}
       run: |
         curl -OL https://static.rust-lang.org/rustup/rustup-init.sh
         chmod +x ./rustup-init.sh
-        ./rustup-init.sh -y
+        ./rustup-init.sh -y --default-toolchain ${{ matrix.toolchain }}
         rm rustup-init.sh
         echo "$HOME/.cargo/bin" >> $GITHUB_PATH
 
     - name: Update Rust
       run: |
-        rustup toolchain install stable --component clippy --component rustfmt
+        rustup toolchain install ${{ matrix.toolchain }} --component clippy --component rustfmt
+        rustup default ${{ matrix.toolchain }}
         rustup target add wasm32-wasip1
 
     - name: Install protobuf compiler
@@ -515,6 +520,7 @@ jobs:
     runs-on: ubuntu-24.04
 
     strategy:
+      fail-fast: false
       matrix:
         example:
         - 'hello_world'
