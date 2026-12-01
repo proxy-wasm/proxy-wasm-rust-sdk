@@ -31,7 +31,9 @@ fn main() {
         }
     }
 
-    if version_check::is_min_version("1.100.0") == Some(false) {
+    if version_check::is_min_version("1.100.0") == Some(false)
+        || version_check::is_min_date("2026-08-28") == Some(false)
+    {
         println!("cargo:rustc-cfg=wasi_call_ctors");
     }
 
