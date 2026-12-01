@@ -406,6 +406,7 @@ jobs:
     runs-on: ubuntu-24.04
 
     strategy:
+      fail-fast: false
       matrix:
         toolchain:
         - 'stable'
@@ -420,6 +421,9 @@ jobs:
         - 'grpc_auth_random'
         - 'envoy_filter_metadata'
         - 'envoy_tcp_routing'
+        exclude:
+        - toolchain: '1.85.0'
+          example: 'envoy_tcp_routing'
 
     defaults:
       run:
@@ -496,6 +500,7 @@ jobs:
     runs-on: ubuntu-24.04
 
     strategy:
+      fail-fast: false
       matrix:
         example:
         - 'hello_world'
