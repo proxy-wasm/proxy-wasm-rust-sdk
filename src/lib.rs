@@ -53,7 +53,7 @@ macro_rules! main {
 macro_rules! main {
     ($code:block) => {
         #[unsafe(no_mangle)]
-        pub extern "C" fn main(argc: usize, argv: *const *const u8) -> isize {
+        pub extern "C" fn main(_argc: isize, _argv: *const *const u8) -> isize {
             $code;
             0
         }
