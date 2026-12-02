@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.2.6] - 2026-12-02
+
+### Fixed
+
+- Fixed compatibility with Rust v1.100.0.
+
+### Changed
+
+- Changed MSRV to v1.71.0.
+
 ## [0.2.5] - 2026-05-20
 
 ### Fixed
@@ -143,6 +153,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Initial release.
 
 
+[0.2.6]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.2...v0.2.3
