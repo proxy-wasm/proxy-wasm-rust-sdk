@@ -19,10 +19,12 @@ on:
   pull_request:
     branches:
     - main
+    - 'releases/**'
 
   push:
     branches:
     - main
+    - 'releases/**'
 
   schedule:
     - cron: '0 0 * * *'
