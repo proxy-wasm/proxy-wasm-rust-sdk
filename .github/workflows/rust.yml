@@ -164,9 +164,8 @@ jobs:
     - name: Test
       run: cargo test
 
-    # Re-enable once our MSRV is Rust v1.71+.
-    # - name: Test (no leaks)
-    #  run: cargo test --features mockalloc
+    - name: Test (no leaks)
+      run: cargo test --features mockalloc
 
     - name: Format (rustfmt)
       run: cargo fmt -- --check
