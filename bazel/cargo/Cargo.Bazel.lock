@@ -68,7 +68,7 @@ dependencies = [
 
 [[package]]
 name = "proxy-wasm"
-version = "0.2.6-dev"
+version = "0.2.6"
 dependencies = [
  "hashbrown",
  "log",
