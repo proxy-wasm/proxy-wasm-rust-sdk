@@ -17,7 +17,9 @@ updates:
   - package-ecosystem: bazel
     directory: /
     schedule:
-      interval: weekly
+      interval: daily
+    cooldown:
+      default-days: 7
 
   - package-ecosystem: cargo
     directories:
@@ -30,9 +32,13 @@ updates:
       - examples/http_config
       - examples/http_headers
     schedule:
-      interval: weekly
+      interval: daily
+    cooldown:
+      default-days: 7
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: daily
+    cooldown:
+      default-days: 7
