@@ -25,7 +25,7 @@ mod allocator;
 mod dispatcher;
 mod logger;
 
-// For crate-type="cdylib" with Rust before v1.100.
+// For crate-type="cdylib" with Rust before v1.100.0.
 #[cfg(all(not(wasi_exec_model_reactor), wasi_call_ctors))]
 #[macro_export]
 macro_rules! main {
@@ -47,7 +47,7 @@ macro_rules! main {
     };
 }
 
-// For crate-type="cdylib" with Rust since v1.100.
+// For crate-type="cdylib" with Rust since v1.100.0.
 #[cfg(all(not(wasi_exec_model_reactor), not(wasi_call_ctors)))]
 #[macro_export]
 macro_rules! main {
