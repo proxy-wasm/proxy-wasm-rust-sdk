@@ -14,7 +14,7 @@
 
 [package]
 name = "proxy-wasm"
-version = "0.2.7-dev"
+version = "0.2.7"
 authors = ["Piotr Sikora <piotrsikora@google.com>"]
 rust-version = "1.71"
 description = "WebAssembly for Proxies"
