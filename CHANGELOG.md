@@ -4,11 +4,19 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.2.7] - 2026-12-11
+
+### Fixed
+
+- Fixed compatibility with Rust v1.100.0.
+  Thanks [@szahariev](https://github.com/szahariev)!
+
 ## [0.2.6] - 2026-12-10
 
 ### Fixed
 
 - Fixed compatibility with Rust v1.100.0.
+  Thanks [@acarlson0000](https://github.com/acarlson0000)!
 
 ### Changed
 
@@ -153,6 +161,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Initial release.
 
 
+[0.2.7]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.6...v0.2.7
 [0.2.6]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.3...v0.2.4
