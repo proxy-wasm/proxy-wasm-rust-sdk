@@ -16,8 +16,8 @@ fn main() {
     println!("cargo:rerun-if-changed=build.rs");
     println!("cargo:rerun-if-env-changed=RUSTFLAGS");
     println!("cargo:rustc-check-cfg=cfg(nightly)");
-    println!("cargo:rustc-check-cfg=cfg(wasi_call_ctors)");
     println!("cargo:rustc-check-cfg=cfg(wasi_exec_model_reactor)");
+    println!("cargo:rustc-check-cfg=cfg(wasi_has_initialize)");
 
     if let Some(toolchain) = std::env::var_os("RUSTUP_TOOLCHAIN") {
         if toolchain.to_string_lossy().contains("nightly") {
@@ -31,10 +31,10 @@ fn main() {
         }
     }
 
-    if version_check::is_min_version("1.100.0") == Some(false)
-        || version_check::is_min_date("2026-08-28") == Some(false)
+    if version_check::is_min_version("1.100.0") == Some(true)
+        && version_check::is_min_date("2026-08-28") == Some(true)
     {
-        println!("cargo:rustc-cfg=wasi_call_ctors");
+        println!("cargo:rustc-cfg=wasi_has_initialize");
     }
 
     if let Some(rustflags) = std::env::var_os("CARGO_ENCODED_RUSTFLAGS") {
