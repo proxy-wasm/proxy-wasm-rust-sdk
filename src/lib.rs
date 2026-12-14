@@ -25,8 +25,10 @@ mod allocator;
 mod dispatcher;
 mod logger;
 
-// For crate-type="cdylib" with Rust before v1.100.0.
-#[cfg(all(not(wasi_exec_model_reactor), wasi_call_ctors))]
+// For crate-type="cdylib" with:
+// - "wasm32-wasip1" with Rust before v1.100.0,
+// - "wasm32-unknown-unknown".
+#[cfg(all(not(wasi_exec_model_reactor), not(wasi_has_initialize)))]
 #[macro_export]
 macro_rules! main {
     ($code:block) => {
@@ -47,8 +49,9 @@ macro_rules! main {
     };
 }
 
-// For crate-type="cdylib" with Rust since v1.100.0.
-#[cfg(all(not(wasi_exec_model_reactor), not(wasi_call_ctors)))]
+// For crate-type="cdylib" with:
+// - "wasm32-wasip1" with Rust since v1.100.0.
+#[cfg(all(not(wasi_exec_model_reactor), wasi_has_initialize))]
 #[macro_export]
 macro_rules! main {
     ($code:block) => {
@@ -60,7 +63,8 @@ macro_rules! main {
     };
 }
 
-// For crate-type="bin" with RUSTFLAGS="-Z wasi-exec-model=reactor".
+// For crate-type="bin" with:
+// - "wasm32-wasip1" with RUSTFLAGS="-Z wasi-exec-model=reactor".
 #[cfg(wasi_exec_model_reactor)]
 #[macro_export]
 macro_rules! main {
