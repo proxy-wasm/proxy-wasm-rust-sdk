@@ -32,7 +32,7 @@ fn main() {
     }
 
     if version_check::is_min_version("1.100.0") == Some(true)
-        && version_check::is_min_date("2026-08-28") == Some(true)
+        && version_check::is_min_date("2026-08-28") != Some(false)
     {
         println!("cargo:rustc-cfg=wasi_has_initialize");
     }
