@@ -56,14 +56,14 @@ alias(
 )
 
 alias(
-    name = "proxy-wasm-0.2.7-dev",
-    actual = "@crates_vendor__proxy-wasm-0.2.7-dev//:proxy_wasm",
+    name = "proxy-wasm-0.2.7",
+    actual = "@crates_vendor__proxy-wasm-0.2.7//:proxy_wasm",
     tags = ["manual"],
 )
 
 alias(
     name = "proxy-wasm",
-    actual = "@crates_vendor__proxy-wasm-0.2.7-dev//:proxy_wasm",
+    actual = "@crates_vendor__proxy-wasm-0.2.7//:proxy_wasm",
     tags = ["manual"],
 )
 

@@ -162,6 +162,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Initial release.
 
 
+[0.2.7]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.6...v0.2.7
 [0.2.6]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.5...v0.2.6
 [0.2.5]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.4...v0.2.5
 [0.2.4]: https://github.com/proxy-wasm/proxy-wasm-rust-sdk/compare/v0.2.3...v0.2.4
