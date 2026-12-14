@@ -9,15 +9,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Fixed
 
 - Fixed compatibility with Rust v1.100.0 for `wasm32-unknown-unknown`.
-  Broken in [0.2.6].
-  Thanks [@szahariev](https://github.com/szahariev)!
+  This issue has been introduced in [0.2.6].
+  Reported by [@szahariev](https://github.com/szahariev).
 
 ## [0.2.6] - 2026-12-10
 
 ### Fixed
 
 - Fixed compatibility with Rust v1.100.0 for `wasm32-wasip1`.
-  Thanks [@acarlson0000](https://github.com/acarlson0000)!
+  Reported by [@acarlson0000](https://github.com/acarlson0000).
 
 ### Changed
 
